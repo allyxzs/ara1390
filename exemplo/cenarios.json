@@ -1,0 +1,52 @@
+{
+  "scenarios": [
+    {
+      "name": "15-minute neighborhoods",
+      "theme": "cities",
+      "horizon": 10,
+      "probability": 0.65,
+      "impact": 78,
+      "readiness": 45
+    },
+    {
+      "name": "Local food webs",
+      "theme": "food",
+      "horizon": 8,
+      "probability": 0.55,
+      "impact": 70,
+      "readiness": 60
+    },
+    {
+      "name": "AI tutors for all",
+      "theme": "education",
+      "horizon": 5,
+      "probability": 0.8,
+      "impact": 85,
+      "readiness": 35
+    },
+    {
+      "name": "Water reuse everywhere",
+      "theme": "water",
+      "horizon": 12,
+      "probability": 0.5,
+      "impact": 90,
+      "readiness": 30
+    },
+    {
+      "name": "Four-day workweek",
+      "theme": "work",
+      "horizon": 6,
+      "probability": 0.45,
+      "impact": 62,
+      "readiness": 55
+    },
+    {
+      "name": "Orbital debris cleanup",
+      "theme": "space",
+      "horizon": 15,
+      "probability": 0.3,
+      "impact": 58,
+      "readiness": 20
+    }
+  ]
+}
